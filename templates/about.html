@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Sakshi Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="wrapper">
+    {% include "header.html"%}
+<main>
+<!-- About Section -->
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-text">
+        <h1>About Me</h1>
+        <p>
+          Hi, I am <strong>Sakshi</strong>, a passionate aspiring <strong>Web Developer</strong>.
+          I enjoy building clean, professional, and creative websites.  
+          Currently, I am pursuing <strong>BSc Computer Science</strong> and focusing on
+          front-end as well as back-end technologies.
+        </p>
+        <p>
+          My goal is to become a professional web developer and contribute
+          to modern, user-friendly applications. I am constantly learning new
+          technologies and improving my coding skills every day.
+        </p>
+        <a href="{{ url_for('skills') }}" class="btn">View My Skills</a>
+      </div>
+    </div>
+  </section>
+</main>
+  {% include "footer.html"%}
+  </div>
+  </body>
+  </html>

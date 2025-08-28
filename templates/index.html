@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sakshi Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="wrapper">
+    {% include "header.html"%}
+    <main>
+  <!-- Banner -->
+  <section class="banner" id="home">
+    <h1>Hello, I'm Sakshi</h1>
+    <p>A Passionate Web Developer</p>
+    <button class="btn"><a href="skills">View My skills</a></button>
+  </section>
+  <!-- Short Intro Section -->
+<section class="intro">
+  <h2>Welcome to My Portfolio</h2>
+  <p>
+    I’m Sakshi, a BSc Computer Science student and aspiring Web Developer.  
+    I specialize in Flask, Python, HTML, CSS, and I’m constantly learning new technologies.
+  </p>
+  <a href="{{ url_for('about') }}" class="btn2">Read More</a>
+</section>
+
+<!-- Skills Snapshot -->
+<section class="skills-preview">
+  <h2>My Core Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">💻 HTML</div>
+    <div class="skill-card">🎨 CSS</div>
+    <div class="skill-card">⚙ Python</div>
+    <div class="skill-card">🌐 Flask</div>
+  </div>
+  <a href="{{ url_for('skills') }}" class="btn2">See All Skills</a>
+</section>
+
+<!-- Highlights Section -->
+<section class="highlights">
+  <div class="highlight-card">🎓 TY BSc CS</div>
+  <div class="highlight-card">📍 Maharashtra, India</div>
+  <div class="highlight-card">🚀 Future Full Stack Developer</div>
+</section>
+
+<!-- Quote Section -->
+<section class="quote">
+  <p>"Transforming my passion for coding into impactful solutions."</p>
+</section>
+</main>
+{% include "footer.html"%}
+</div>
+</body>
+</html>
